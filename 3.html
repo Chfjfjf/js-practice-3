@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>JS Sum</title>
+</head>
+<body>
+<script>
+function sumTo(n) {
+    let sum = 0;
+    if (n >= 1) {
+        for (let i = 1; i <= n; i++) {
+            sum += i;
+        }
+    } else {
+        for (let i = 1; i >= n; i--) {
+            sum += i;
+        }
+    }
+    return sum;
+}
+console.log(sumTo(5));   // 15
+console.log(sumTo(-5));  // -15
+</script>
+</body>
+</html>
